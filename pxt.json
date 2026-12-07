@@ -1,14 +1,22 @@
 {
-  "name": "ambar-serial",
-  "version": "0.1.1",
-  "description": "AMBAR-Bibliothek für den Calliope mini. Übertragung via Webserial",
-  "license": "MIT",
-  "public": true,
-  "dependencies": {
-    "core": "*"
-  },
-  "files": [
-    "main.ts",
-    "README.md"
-  ]
+    "name": "ambar-serial",
+    "version": "1.0.0",
+    "description": "AMBAR Soundbox: Töne und Melodien (ABC-Notation) vom Calliope mini über WebSerial an die AMBAR Soundbox senden",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "icon": "icon.png",
+    "supportedTargets": [
+        "calliopemini"
+    ],
+    "preferredEditor": "blocksprj",
+    "public": true
 }

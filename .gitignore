@@ -1,0 +1,11 @@
+built
+node_modules
+pxt_modules
+yotta_modules
+yotta_targets
+.pxt
+_site
+*.db
+*.tgz
+.header.json
+.simstate.json
