@@ -284,7 +284,7 @@ namespace AMBAR {
         for (let k = 0; k < freqs.length; k++) {
             const ms = Math.round(unitMs * durs[k] / DUR_UNIT)
             if (freqs[k] > 0) {
-                const gap = Math.min(NOTE_GAP_MS, Math.idiv(ms, 4))
+                const gap = Math.min(NOTE_GAP_MS, Math.floor(ms / 4))
                 forceSend(freqs[k], channel)
                 basic.pause(ms - gap)
                 sendNumber(0, channel)

@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "target": "ES2015",
+        "lib": ["ES2015"],
+        "noImplicitAny": true,
+        "outDir": "built",
+        "rootDir": "."
+    },
+    "include": ["main.ts", "test.ts", "typings/*.d.ts"]
+}
